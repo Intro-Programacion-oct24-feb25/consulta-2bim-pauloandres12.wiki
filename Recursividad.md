@@ -12,16 +12,14 @@ Podemos utilizar recursividad para reemplazar cualquier tipo de bucle. muchas es
 ## Las tres leyes de la recursión 
 Todos los algoritmos recursivos deben obedecer tres leyes importantes:
 
-Un algoritmo recursivo debe llamarse a sí mismo, recursivamente.
-Un algoritmo recursivo debe tener un caso base.
-Un algoritmo recursivo debe cambiar su estado y moverse hacia el caso base.
-Un caso base es la condición que permite que el algoritmo deje de recursar.
+* El algoritmo debe llamarse a sí mismo.
+* El algoritmo debe tener un caso base.
+* El algoritmo debe cambiar su estado y moverse hacia el caso base.
 
-Un caso base suele ser un problema lo suficientemente pequeño como para resolverlo directamente.
-En el "factorial" algoritmo el caso base es "n=1".
-Debemos organizar un cambio de estado que mueva el algoritmo hacia el caso base.
+La recursión es una técnica de programación que consiste en definir un problema en términos de una versión más simple de sí mismo. Se utiliza para resolver problemas complejos dividiéndolos en problemas más pequeños y fáciles. 
 
-Un cambio de estado significa que se modifican algunos datos que utiliza el algoritmo.
-Generalmente los datos que representan nuestro problema se hacen más pequeños de algún modo.
-En la "factorial" n disminuye.
+Las leyes de la recursión se explican a continuación: 
+* Caso base: Es la condición que permite que el algoritmo detenga la recursividad. Se trata de un problema lo suficientemente pequeño como para resolverlo directamente.
+* Cambio de estado: Se produce un cambio de estado que hace que el algoritmo se acerque al caso base. Por lo general, los datos que representan el problema se hacen más pequeños de alguna manera.
+* Llamada recursiva: El algoritmo debe llamarse a sí mismo.
 
