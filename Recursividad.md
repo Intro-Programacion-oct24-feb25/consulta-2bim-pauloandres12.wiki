@@ -23,3 +23,8 @@ Las leyes de la recursión se explican a continuación:
 * Cambio de estado: Se produce un cambio de estado que hace que el algoritmo se acerque al caso base. Por lo general, los datos que representan el problema se hacen más pequeños de alguna manera.
 * Llamada recursiva: El algoritmo debe llamarse a sí mismo.
 
+Bibliografia: 
+* https://ccia.ugr.es/~jfv/ed1/c/cdrom/cap6/cap66.htm
+* https://www.netmentor.es/entrada/Recursividad-programacion
+* https://pages-di-unipi-it.translate.goog/marino/python/Recursion/TheThreeLawsofRecursion.html?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=rq#
+
