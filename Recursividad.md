@@ -1,4 +1,3 @@
-# Recursividad
 
 ## ¿Qué es la recursividad?
 
